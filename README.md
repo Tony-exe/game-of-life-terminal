@@ -42,10 +42,6 @@ The animation runs in the terminal, drawing the grid frame‑by‑frame at about
 - Add ANSI colors or “rainbow” effects by modifying the `render` function (using escape codes like `\033[92m` for green).
 - Turn the board into a torus (wrap‑around borders) by modifying the neighbor checks in `check_around()`.
 
-## 📝 License
-
-This project is MIT‑licensed. See the `LICENSE` file for details.
-
 ---
 
 Enjoy watching emergent patterns evolve in your terminal!
